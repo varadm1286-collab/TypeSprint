@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeSprint | Typing Speed Tester</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Type<span>Sprint</span></h1>
+            <p>Test your typing speed and accuracy</p>
+        </header>
+
+        <div class="stats">
+            <div class="stat-box">
+                <h2 id="time">30</h2>
+                <p>Time Left</p>
+            </div>
+
+            <div class="stat-box">
+                <h2 id="wpm">0</h2>
+                <p>WPM</p>
+            </div>
+
+            <div class="stat-box">
+                <h2 id="accuracy">100%</h2>
+                <p>Accuracy</p>
+            </div>
+
+            <div class="stat-box">
+                <h2 id="errors">0</h2>
+                <p>Errors</p>
+            </div>
+        </div>
+
+        <div class="settings">
+            <button class="mode active" data-time="30">30 Seconds</button>
+            <button class="mode" data-time="60">60 Seconds</button>
+        </div>
+
+        <div class="typing-box" id="typingBox">
+            <div id="quote"></div>
+            <textarea id="input" placeholder="Click here and start typing..." disabled></textarea>
+        </div>
+
+        <div class="buttons">
+            <button id="startBtn">Start Test</button>
+            <button id="restartBtn">Restart</button>
+        </div>
+
+        <div id="result" class="result hidden">
+            <h2>Test Completed!</h2>
+            <div class="result-stats">
+                <div>
+                    <h3 id="finalWpm">0</h3>
+                    <p>WPM</p>
+                </div>
+                <div>
+                    <h3 id="finalAccuracy">0%</h3>
+                    <p>Accuracy</p>
+                </div>
+                <div>
+                    <h3 id="finalErrors">0</h3>
+                    <p>Errors</p>
+                </div>
+            </div>
+            <button id="tryAgainBtn">Try Again</button>
+        </div>
+
+        <footer>
+            <p>Built with HTML, CSS & JavaScript</p>
+            <p>Contact: varadm1286@gmail.com</p>
+            <p>
+                LinkedIn: 
+                <a href="https://www.linkedin.com/in/varad-marlegaonkar-b73980344/" target="_blank" rel="noopener noreferrer">
+                    https://www.linkedin.com/in/varad-marlegaonkar-b73980344/
+                </a>
+            </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
